@@ -35,3 +35,4 @@ ls-live-instance.json.tmp
 /Workspaces/
 /*.esproj.*.lock
 /spk_debug_key.pem
+/.agents/mcp_config.json
